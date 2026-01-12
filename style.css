@@ -1,0 +1,101 @@
+:root {
+  --bg-start: #dbe6f6;
+  --bg-end: #f2f7fc;
+  --card-bg: rgba(255,255,255,0.9);
+  --text: #1c1c1c;
+  --muted: #555;
+  --accent: #6b7dfa;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: linear-gradient(145deg, var(--bg-start), var(--bg-end));
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 1000px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+.header { text-align: center; margin-bottom: 40px; }
+.header h1 { font-size: 2.5rem; margin: 0; color: var(--accent); }
+.header .subtitle { margin-top: 6px; color: var(--muted); font-style: italic; font-size: 1rem; }
+.header .big-text { 
+  margin-top: 12px; 
+  font-size: 1.6rem; 
+  font-weight: bold; 
+  color: #4a4a8c; 
+  font-style: italic; 
+}
+
+.content { display: grid; grid-template-columns: 360px 1fr; gap: 30px; }
+.editor, .dreams {
+  background: var(--card-bg);
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.editor h2, .dreams h2 { margin-top: 0; color: var(--accent); }
+
+input, textarea {
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 16px;
+  color: var(--text);
+  font-size: 15px;
+  outline: none;
+  background: #fff;
+}
+
+textarea { min-height: 140px; resize: vertical; }
+
+button {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #8faeff, #6b7dfa);
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #fff;
+  transition: 0.3s;
+}
+
+button:hover { transform: translateY(-2px); opacity: 0.95; }
+
+button#clear { margin-top: 10px; background: #ff6b6b; }
+button#clear:hover { opacity: 0.9; }
+
+#status { margin-top: 10px; color: var(--muted); font-style: italic; }
+
+.dream-list { display: grid; gap: 16px; }
+
+.dream-card {
+  background: rgba(255,255,255,0.95);
+  border-radius: 14px;
+  padding: 18px;
+  transition: 0.3s;
+  border-left: 6px solid var(--accent);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+
+.dream-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.dream-card h3 { margin: 0 0 6px; font-size: 1.15rem; }
+.dream-card small { color: var(--muted); font-size: 0.85rem; }
+.dream-card p { margin: 8px 0 0; line-height: 1.5; }
+
+@media (max-width: 900px) { .content { grid-template-columns: 1fr; } }

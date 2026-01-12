@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dream Journal 🌙</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <header class="header">
+    <h1>🌙 Dream Journal</h1>
+    <p class="subtitle">Reflect, record & cherish your dreams</p>
+    <p class="big-text">✨ “Dream big, sleep well, and let your imagination flow.” ✨</p>
+  </header>
+
+  <main class="content">
+
+    <!-- Editor Section -->
+    <section class="editor">
+      <h2>New Dream</h2>
+      <input id="title" placeholder="Dream Title">
+      <textarea id="text" placeholder="Write multiple dreams, one per line..."></textarea>
+      <button id="save">Save Dream(s)</button>
+      <button id="clear">Clear All Dreams</button>
+      <p id="status"></p>
+    </section>
+
+    <!-- Dreams Section -->
+    <section class="dreams">
+      <h2>Your Dreams</h2>
+      <div id="list" class="dream-list"></div>
+    </section>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
